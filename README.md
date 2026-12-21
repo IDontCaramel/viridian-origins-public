@@ -1,4 +1,4 @@
-**Viridian Origins** is an Origins addition mod for Minecraft 26.3 which is currently an updated version of the Origins mod itself.
+**Viridian Origins** is an Origins addition mod for Minecraft 26.4 which is currently an updated version of the Origins mod itself.
 
 For more information on additions and compatibility, you can check out the [docs](https://idontcaramel.github.io/viridian-tools/).
 
@@ -10,7 +10,7 @@ A special thanks to the people who helped make this project possible:
 
 - **Corrix** for helping with development and being an absolute goat.
 - **Fox** for running the Sphinx SMP and making the assets.
-- **Lasow** for bug testing and helping iron out issues.
+- **Lasow** for bug testing and updating origins to the new version.
 
 And, of course, a huge thank you to the creators and contributors of the [original Origins mod](https://github.com/apace100/origins-fabric), without whom this project wouldn't exist. <3
 
